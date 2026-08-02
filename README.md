@@ -1,36 +1,6 @@
-# AutoWrangle AI
+# AutoWrangle
 
-AutoWrangle AI is a Streamlit dashboard I built to automate the parts of data cleaning that eat up the most time: profiling a dataset, flagging quality issues, generating fix recommendations, building a preprocessing pipeline, and turning all of it into runnable Python code. There's also a chat feature (powered by Claude) so you can just ask questions about your dataset in plain language.
-
-## Getting started
-
-Clone or unzip the project, then:
-
-```bash
-cd autowrangle_ai
-```
-
-Set up a virtual environment (not required, but keeps dependencies contained):
-
-```bash
-python -m venv venv
-source venv/bin/activate        # Mac/Linux
-venv\Scripts\activate           # Windows
-```
-
-Install dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-Run it:
-
-```bash
-streamlit run app.py
-```
-
-It'll open at `http://localhost:8501`.
+AutoWrangle is a Streamlit dashboard I built to automate the parts of data cleaning that eat up the most time: profiling a dataset, flagging quality issues, generating fix recommendations, building a preprocessing pipeline, and turning all of it into runnable Python code. There's also a chat feature (requires your API key) so you can just ask questions about your dataset in plain language.
 
 ## Project structure
 
@@ -86,6 +56,3 @@ If you don't want to upload your own, four are built in and loadable from the si
 - **Sales** (2,350 rows) — inconsistent text in Gender, mixed categories, missing Revenue
 - **Credit** (5,000 rows) — severe class imbalance (3% fraud), missing values, outliers in Amount
 
-## License
-
-MIT — see [LICENSE](LICENSE) for details.
